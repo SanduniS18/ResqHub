@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 44" fill="none">
+  <rect width="40" height="40" y="2" rx="10" fill="#176B52"/>
+  <path d="M20 23.5c-3.8 0-6.8 2.4-6.8 5.2 0 1.9 1.4 3.3 3.4 3.3 1.2 0 2.3-.5 3.4-.5s2.2.5 3.4.5c2 0 3.4-1.4 3.4-3.3 0-2.8-3-5.2-6.8-5.2Z" fill="#FFFFFF"/>
+  <circle cx="13.5" cy="18.2" r="2.3" fill="#FFFFFF"/>
+  <circle cx="18.2" cy="14.2" r="2.3" fill="#FFFFFF"/>
+  <circle cx="22.8" cy="14.2" r="2.3" fill="#FFFFFF"/>
+  <circle cx="27.2" cy="18.2" r="2.3" fill="#FFFFFF"/>
+  <path d="M20 6.8l1.2 2.4-1.2 1.2-1.2-1.2L20 6.8Z" fill="#E9F5EF" opacity="0.85"/>
+  <text x="50" y="28" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="22" font-weight="700" fill="#176B52" letter-spacing="-0.02em">ResQ<tspan fill="#26352E">Hub</tspan></text>
+</svg>
